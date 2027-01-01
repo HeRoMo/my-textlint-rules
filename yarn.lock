@@ -347,43 +347,6 @@
   resolved "https://registry.yarnpkg.com/@keyv/serialize/-/serialize-1.1.1.tgz#0c01dd3a3483882af7cf3878d4e71d505c81fc4a"
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
-"@kvs/env@^1.1.0":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@kvs/env/-/env-1.2.0.tgz#e5e28d229af08cc4e769b06d065feb61f99ee28f"
-  integrity sha512-MJVudIYrHg1E0AKrognxK5EdqKFjYSsHsa47WQf8rIyzoeSK614mnqJ+2+ZJr7nY9nUYkYsFivxXbQffIzcqcg==
-  dependencies:
-    "@kvs/indexeddb" "^1.2.0"
-    "@kvs/node-localstorage" "^1.2.0"
-
-"@kvs/indexeddb@^1.2.0":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@kvs/indexeddb/-/indexeddb-1.2.0.tgz#c93a4c2eb7a368f3c01e2544f1f4d90921153a5b"
-  integrity sha512-elB0vtvM33ayqHVSL2jl5TMtoW/YaESuJVGf9yEO+8KZjhs+xxSDoUIEJYn9qD7pZc/LyMXVFBglr5Pxf2vWAQ==
-  dependencies:
-    "@kvs/types" "^1.2.0"
-
-"@kvs/node-localstorage@^1.2.0":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@kvs/node-localstorage/-/node-localstorage-1.2.0.tgz#e771a7ca43b29294512b4d713e9c9e04ae4c0d4c"
-  integrity sha512-KJU0o2wjavwfTMpvfzA2vqPFOqb67n2UGvbsHi0bgwfVtkzd0fS/Ev/my9sayDHrXLx7SJJvXtqE8VM4nzEjqw==
-  dependencies:
-    "@kvs/storage" "^1.2.0"
-    app-root-path "^3.0.0"
-    mkdirp "^1.0.4"
-    node-localstorage "^2.1.6"
-
-"@kvs/storage@^1.2.0":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@kvs/storage/-/storage-1.2.0.tgz#b9eaaed145dcba1a42891b2f418402b8b4a60d01"
-  integrity sha512-Zd9rA4U3/h8n3CxNUzMnsz5+UPOng1dXOc0MyEy0RQzF0XlWSTyOrxErn57bPbO0MHoHdw11MEzhDDRYsNj7ZA==
-  dependencies:
-    "@kvs/types" "^1.2.0"
-
-"@kvs/types@^1.2.0":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@kvs/types/-/types-1.2.0.tgz#45e9e37865dff28a274145ea87857ec8e93515c6"
-  integrity sha512-88x1wFRMYg6DyCuX2jeLx2s8q7H3ayRtPD+OVhsSC5v7ek+FP7cv9ooVCC/+Ib5QzNWzkZpd4Uap6O9HrAxq6g==
-
 "@modelcontextprotocol/sdk@^1.29.0":
   version "1.29.0"
   resolved "https://registry.yarnpkg.com/@modelcontextprotocol/sdk/-/sdk-1.29.0.tgz#79786d8b525e269de850ac82b1f1f757f3915f44"
@@ -420,15 +383,15 @@
     sentence-splitter "^5.0.0"
     textlint-rule-helper "^2.3.1"
 
-"@textlint/ast-node-types@15.4.0":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-15.4.0.tgz#d08fe620d3a82fe2265c6ffff66ac6b0c030969f"
-  integrity sha512-IqY8i7IOGuvy05wZxISB7Me1ZyrvhaQGgx6DavfQjH3cfwpPFdDbDYmMXMuSv2xLS1kDB1kYKBV7fL2Vi16lRA==
-
 "@textlint/ast-node-types@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-15.7.1.tgz#20f3f9111d735be70831be61ccb3e8d4420a8c71"
   integrity sha512-Wii5UgUKFEh9Uv6wbq1zr4/Kf+dtjiUuzPrrXzKp8H+ifkvKNzi23V4Nz+6wVyHQn5T28AFuc8VH8OtzvGYecA==
+
+"@textlint/ast-node-types@16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-16.2.6.tgz#17cf6b47d4ad4d0ce11d19d30d2970f22d957fd0"
+  integrity sha512-hc7mUOYiUlV+a3okHoogZXkGxNdCzL65q240T1aZcpwCEkLAvc3AkWcpYsdMT4m7MoxJ/I/WWvMQ0unAKfqHWg==
 
 "@textlint/ast-node-types@^12.0.0", "@textlint/ast-node-types@^12.6.1":
   version "12.6.1"
@@ -440,20 +403,20 @@
   resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz#00424f7b9bc6fe15cf6a78468ffe1e5d1adce5b2"
   integrity sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ==
 
-"@textlint/ast-tester@15.4.0":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/ast-tester/-/ast-tester-15.4.0.tgz#308223246f75598d7a76d902e8950f2970f0fc48"
-  integrity sha512-R5Wk0FAlEOzBm5WtUUYYYHmHw3quAIbKHB5mLYFVpMew6vNfdIItVxnBLgEGiLBNn3r93D7BniUxbi4itM2HUA==
-  dependencies:
-    "@textlint/ast-node-types" "15.4.0"
-    debug "^4.4.3"
-
 "@textlint/ast-tester@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/ast-tester/-/ast-tester-15.7.1.tgz#38de067ef661bd5da75ed8d99cfa5f3bca35b0bc"
   integrity sha512-0CZWFKB7D21y8LA4Dv5irOX1/iGDGwM4OTaW7PxJpfRhXCL40uMOhS+P+1bjFmpSkM/DF/5HPRph0E744iJobw==
   dependencies:
     "@textlint/ast-node-types" "15.7.1"
+    debug "^4.4.3"
+
+"@textlint/ast-tester@16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/ast-tester/-/ast-tester-16.2.6.tgz#d0d1509897009daf88f2370c935efad6ffc3ca03"
+  integrity sha512-pXyQnsXYZrKEddGMmUKJUlfID1zp47wF7IpAl0oHesD59DhObtEwUxNmboCy3S/+Wlyqo75xs7rwpjypczmrYg==
+  dependencies:
+    "@textlint/ast-node-types" "16.2.6"
     debug "^4.4.3"
 
 "@textlint/ast-tester@^12.6.1":
@@ -472,19 +435,19 @@
     "@textlint/ast-node-types" "^13.4.1"
     debug "^4.3.4"
 
-"@textlint/ast-traverse@15.4.0":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/ast-traverse/-/ast-traverse-15.4.0.tgz#3e492e2e0e528d124c145d953810630beafdc8c4"
-  integrity sha512-gzFNjgg3DuBdB8f9mRKjVyVEhAKGpLTKIkyRfG3aX0ZCbpWEaHFNVaZmcXRyQGmloYrMT86XVogGQjJPeiHjfQ==
-  dependencies:
-    "@textlint/ast-node-types" "15.4.0"
-
 "@textlint/ast-traverse@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/ast-traverse/-/ast-traverse-15.7.1.tgz#89fe60dddf6d93b4f294aeafc6c6d9b59b7031fb"
   integrity sha512-tFgFiSbh6fdQo7MF4FYQoQBHqM8BoTEfvubGXm7Xi65QRYefNz+iuXYaoyto6OlMj5M95u9Gk/Ni7577rZ8uow==
   dependencies:
     "@textlint/ast-node-types" "15.7.1"
+
+"@textlint/ast-traverse@16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/ast-traverse/-/ast-traverse-16.2.6.tgz#e07f5aa1cbdc5d76c080a0dc265cdb83798b77f3"
+  integrity sha512-lVWJvV6HgNQ23I/ocTgjjuWB8um9m7RZX8jaP7zu8jQ4infWISuDJx1lz6Cq4qxQNpmI6D78HDEwGET4eY0XYQ==
+  dependencies:
+    "@textlint/ast-node-types" "16.2.6"
 
 "@textlint/ast-traverse@^12.6.1":
   version "12.6.1"
@@ -500,13 +463,13 @@
   dependencies:
     "@textlint/ast-node-types" "^13.4.1"
 
-"@textlint/config-inliner@0.18.5":
-  version "0.18.5"
-  resolved "https://registry.yarnpkg.com/@textlint/config-inliner/-/config-inliner-0.18.5.tgz#db5dc2059850c885b0ab31d872c3126610fe8bc4"
-  integrity sha512-PhP1+l2eWdsH7kSqJkQdcSCuHkU10dpRyub80amJzz87vYGRDSPtDFv7SgoNAi4VPaLRrwP5Z6eptgTzZPdh/A==
+"@textlint/config-inliner@0.19.0":
+  version "0.19.0"
+  resolved "https://registry.yarnpkg.com/@textlint/config-inliner/-/config-inliner-0.19.0.tgz#7b203e76383b5e964be832fbf4a5ca57ba270cd4"
+  integrity sha512-xHtMLTHocpstkaWSEx8L4P1QkDOvXDLGABRNhMwO3lOfovcC93E3jwMefc4PGoF/pshtG288kh+WORcMg7xDxQ==
   dependencies:
-    "@textlint/config-loader" "^15.0.1"
-    "@textlint/types" "^15.0.1"
+    "@textlint/config-loader" "^16.2.6"
+    "@textlint/types" "^16.2.6"
     untildify "^4.0.0"
 
 "@textlint/config-loader@15.7.1":
@@ -522,38 +485,36 @@
     debug "^4.4.3"
     rc-config-loader "^4.1.4"
 
-"@textlint/config-loader@^15.0.1":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/config-loader/-/config-loader-15.4.0.tgz#a334389f035625b2ba3388979547c2dfa69cf0a7"
-  integrity sha512-/rarfemXGdKvEDp+L2oiVWTePtkya6w1LFfe2FHJUf0cviogan0cZgHvmY4/b/MFjJvSgGxyl5lUKZGlBaoi8Q==
+"@textlint/config-loader@^16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/config-loader/-/config-loader-16.2.6.tgz#004a17f59cf176879d80e4049d1e3191b90e3670"
+  integrity sha512-hKvotEJDaELtg5dd+jogR4PMkihWHW8EPoQid5XpEPYjCy9aB41bdtTD3kDtJ0kR1WUwfB3Z6iwdWp/To35TCg==
   dependencies:
-    "@textlint/kernel" "15.4.0"
-    "@textlint/module-interop" "15.4.0"
-    "@textlint/resolver" "15.4.0"
-    "@textlint/types" "15.4.0"
-    "@textlint/utils" "15.4.0"
-    debug "^4.4.3"
-    rc-config-loader "^4.1.3"
+    "@textlint/kernel" "16.2.6"
+    "@textlint/module-interop" "16.2.6"
+    "@textlint/resolver" "16.2.6"
+    "@textlint/types" "16.2.6"
+    "@textlint/utils" "16.2.6"
+    rc-config-loader "^4.2.0"
 
-"@textlint/config-partial-parser@0.18.5":
-  version "0.18.5"
-  resolved "https://registry.yarnpkg.com/@textlint/config-partial-parser/-/config-partial-parser-0.18.5.tgz#9452ea936fbc71e113577830b5945ab62d6835f3"
-  integrity sha512-mUxJH5EK/g5G8qOgA/nWR0kWsdq35RdnY0xp5+sEetjzeEKnnB64/XJcaqj2pVNaYMlasjJ75d/XoVx5Sn7A6g==
+"@textlint/config-partial-parser@0.19.0":
+  version "0.19.0"
+  resolved "https://registry.yarnpkg.com/@textlint/config-partial-parser/-/config-partial-parser-0.19.0.tgz#506449f87e2a25f722f8be2eee8d6ccab8c1a7dc"
+  integrity sha512-6JOqWNy/WGZpqkeEQt6cjHbzGyme0MK9Y18DfNY6rrLp7vCLZQtcjA8W4d15HG7HGF4jV2epE9gETw+JximkiA==
   dependencies:
-    "@textlint/config-loader" "^15.0.1"
-    "@textlint/kernel" "^15.0.1"
-    "@textlint/types" "^15.0.1"
-    "@textlint/utils" "^15.0.1"
-
-"@textlint/feature-flag@15.4.0":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/feature-flag/-/feature-flag-15.4.0.tgz#c09c976a0f139e469cfc6886a1e9d14465ff0086"
-  integrity sha512-fDGQJW6wNj2IdBvBzFYreiSw+7WhH1d7SlpqZPA8UX+gUU/TMwXU9VI55OF1QFEy/KPvaD3vtukE3B75wM04Sw==
+    "@textlint/config-loader" "^16.2.6"
+    "@textlint/kernel" "^16.2.6"
+    "@textlint/utils" "^16.2.6"
 
 "@textlint/feature-flag@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/feature-flag/-/feature-flag-15.7.1.tgz#1731d9347bd9c20bc2b0bc3bf89172b8d4ef626c"
   integrity sha512-ZFIJ2edV7K04UJ7/7ptvL61vs54MHYzDaIfTW+vaXwq5KDeCD2QyjsKt+TbOHQ8n8sW6fO171n4p0gwRo01Ojg==
+
+"@textlint/feature-flag@16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/feature-flag/-/feature-flag-16.2.6.tgz#ef30270e40abc1153f9ece57a0a636667bf49341"
+  integrity sha512-lRqqMTy3Eo/UQK8dlg7S7Y2Tq0zKAYMHnaRZ3C+/kwXaL54v2F3VTdCuz/T2EJxE9rdZ1H+J4IJkf1djON4l+A==
 
 "@textlint/feature-flag@^12.6.1":
   version "12.6.1"
@@ -585,22 +546,6 @@
   resolved "https://registry.yarnpkg.com/@textlint/get-config-base-dir/-/get-config-base-dir-2.0.0.tgz#3d0e862e1dd67cf8286ca52f8bd911e10dca2941"
   integrity sha512-J3cG1pl2llYD4ZaZMe0qVgVaHT8RvT+/SW1FHQ8HRceNalMM9O0Y8iIgtl4GGOx4vMghoIPKFVLASw8P8bJ3ZA==
 
-"@textlint/kernel@15.4.0", "@textlint/kernel@^15.0.1":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/kernel/-/kernel-15.4.0.tgz#67613aaf7dc408c906969bfb651231f637c51617"
-  integrity sha512-mXQs1jCoBQJY8jvAF+j4v/JxsGoAGp3AvI98UkXmdhmWCYPbBnQ3zuQ+O9UewvcaoDF5kvjs+dXXfUIn9nJk5g==
-  dependencies:
-    "@textlint/ast-node-types" "15.4.0"
-    "@textlint/ast-tester" "15.4.0"
-    "@textlint/ast-traverse" "15.4.0"
-    "@textlint/feature-flag" "15.4.0"
-    "@textlint/source-code-fixer" "15.4.0"
-    "@textlint/types" "15.4.0"
-    "@textlint/utils" "15.4.0"
-    debug "^4.4.3"
-    fast-equals "^4.0.3"
-    structured-source "^4.0.0"
-
 "@textlint/kernel@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/kernel/-/kernel-15.7.1.tgz#28a72c00ac8023be4d92e73a408d9aea0dcf881b"
@@ -616,6 +561,21 @@
     debug "^4.4.3"
     fast-equals "^4.0.3"
     structured-source "^4.0.0"
+
+"@textlint/kernel@16.2.6", "@textlint/kernel@^16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/kernel/-/kernel-16.2.6.tgz#0a55a76456dd530c54c9289ab12867460b201c37"
+  integrity sha512-PQsbem3KJfZVoHS1Te0ru95OssfS5R5hsSrQd0Aw9H+iSrARp1kpD7Cs/Fkff3cKBRs/kWjBbSBkEOrG8X1SdA==
+  dependencies:
+    "@textlint/ast-node-types" "16.2.6"
+    "@textlint/ast-tester" "16.2.6"
+    "@textlint/ast-traverse" "16.2.6"
+    "@textlint/feature-flag" "16.2.6"
+    "@textlint/source-code-fixer" "16.2.6"
+    "@textlint/types" "16.2.6"
+    "@textlint/utils" "16.2.6"
+    debug "^4.4.3"
+    fast-equals "^4.0.3"
 
 "@textlint/kernel@^12.6.1":
   version "12.6.1"
@@ -669,22 +629,6 @@
     table "^6.9.0"
     text-table "^0.2.0"
 
-"@textlint/markdown-to-ast@15.4.0":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/markdown-to-ast/-/markdown-to-ast-15.4.0.tgz#729ba4b5a4790f1811a4359dac76f47b0425d03b"
-  integrity sha512-UnSkL7+6IfOuO9odJZyJdvX3QoO65lFNdR3purldFRWQ6fJ0TY/hshm7y+Hc0TJV2RlwpsSSM1jX32u/FHVBlg==
-  dependencies:
-    "@textlint/ast-node-types" "15.4.0"
-    debug "^4.4.3"
-    mdast-util-gfm-autolink-literal "^0.1.3"
-    neotraverse "^0.6.18"
-    remark-footnotes "^3.0.0"
-    remark-frontmatter "^3.0.0"
-    remark-gfm "^1.0.0"
-    remark-parse "^9.0.0"
-    structured-source "^4.0.0"
-    unified "^9.2.2"
-
 "@textlint/markdown-to-ast@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/markdown-to-ast/-/markdown-to-ast-15.7.1.tgz#c35b024f4ebbc15051150ea30ea867ee14115af1"
@@ -700,6 +644,13 @@
     remark-parse "^9.0.0"
     structured-source "^4.0.0"
     unified "^9.2.2"
+
+"@textlint/markdown-to-ast@16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/markdown-to-ast/-/markdown-to-ast-16.2.6.tgz#93905163b5948cf3a17dd4709cca0fa18cc86e9c"
+  integrity sha512-EjNNL+axSzc08HRuj/f82XKEfr1rq/9RquVSmL9NyXe3CbVX06AAn9U+1Ly+OrRymnkx4LohkkcPI1eqzQgMIA==
+  dependencies:
+    "@textlint/ast-node-types" "16.2.6"
 
 "@textlint/markdown-to-ast@^12.6.1":
   version "12.6.1"
@@ -731,15 +682,15 @@
     traverse "^0.6.7"
     unified "^9.2.2"
 
-"@textlint/module-interop@15.4.0", "@textlint/module-interop@^15.0.1":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/module-interop/-/module-interop-15.4.0.tgz#280e4b14de4c4fdc144312c39ebefab37dd92243"
-  integrity sha512-uGf+SFIfzOLCbZI0gp+2NLsrkSArsvEWulPP6lJuKp7yRHadmy7Xf/YHORe46qhNyyxc8PiAfiixHJSaHGUrGg==
-
 "@textlint/module-interop@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/module-interop/-/module-interop-15.7.1.tgz#55d85afdcb1c820ffdb50f91de353b20cf24f957"
   integrity sha512-Jg+sQW2L/cRJypk59wtcMUVVpt8vmit5ZMT3gUnFwevP3A6Qp1HfOtUy9ObT4hBX3lOSGT/ekcCDxR1pL7uH1g==
+
+"@textlint/module-interop@16.2.6", "@textlint/module-interop@^16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/module-interop/-/module-interop-16.2.6.tgz#b676793255c92536ca37aea24cccf351a2f070be"
+  integrity sha512-0MVtz4qC8MpTrqEM5hbMtHZ8+cc5g0BUH7I4tRpiV+xnikteo55kYegH5e6h0uw6UB9+/iuLVZi/Vx4NlwQjEA==
 
 "@textlint/module-interop@^14.4.0":
   version "14.5.0"
@@ -768,65 +719,43 @@
     lodash.uniq "^4.5.0"
     lodash.uniqwith "^4.5.0"
 
-"@textlint/resolver@15.4.0":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/resolver/-/resolver-15.4.0.tgz#4a413bc5b4d66ee15d01549a714fb222ae886e19"
-  integrity sha512-Vh/QceKZQHFJFG4GxxIsKM1Xhwv93mbtKHmFE5/ybal1mIKHdqF03Z9Guaqt6Sx/AeNUshq0hkMOEhEyEWnehQ==
-
 "@textlint/resolver@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/resolver/-/resolver-15.7.1.tgz#858cbce78e3c3b66354b0eb1fec77bfa8f9ee5d9"
   integrity sha512-8XnO0pgF6mXnm41VvWmBbEIdGPhiCUt31uLZkOis1ECeg/1SoUcIT6Mx/F0e1rukq8l0UlOSeY9a31CsvRMK0g==
 
-"@textlint/runtime-helper@0.18.5":
-  version "0.18.5"
-  resolved "https://registry.yarnpkg.com/@textlint/runtime-helper/-/runtime-helper-0.18.5.tgz#8ed0173a3f079158bf3d13d66bbe2d9ef69d5909"
-  integrity sha512-LnWaf/ab5PLGm3fpmHbrB7ZTsLXG4tCyeClbwFWuzcyzs56rINf9WHeiimKsU1lPYg89ELU/YromI9Muo6lDZQ==
-  dependencies:
-    "@kvs/env" "^1.1.0"
-    "@textlint/config-loader" "^15.0.1"
-    "@textlint/kernel" "^15.0.1"
-    "@textlint/module-interop" "^15.0.1"
-    "@textlint/types" "^15.0.1"
-    "@textlint/utils" "^15.0.1"
+"@textlint/resolver@16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/resolver/-/resolver-16.2.6.tgz#0da94fb43ac53a4a293374087d1915a0a8450ebf"
+  integrity sha512-5oOkOP2UBgDln3SHl/8/gPEj0UU5N2frwZ/EzK+1zlF7XmYma0bhKe8G+qnZsQxMvB0tkHZcR5N5BAN4DCSmXA==
 
-"@textlint/script-compiler@0.18.5":
-  version "0.18.5"
-  resolved "https://registry.yarnpkg.com/@textlint/script-compiler/-/script-compiler-0.18.5.tgz#cf7d00d1515df868af15fc84ba24581f445efa86"
-  integrity sha512-cgghjxkXYJrAY1nyjtKWLOn3Q9043wwPegzP3JdEymXW+dkGsycjth8FxajhNSNmKVHvEQfWYeNsa70GDJeOOQ==
+"@textlint/script-compiler@0.19.0":
+  version "0.19.0"
+  resolved "https://registry.yarnpkg.com/@textlint/script-compiler/-/script-compiler-0.19.0.tgz#2c2d2f77f873ffbe37d585f8247f4095915f5c29"
+  integrity sha512-3pl78NGDaQl9YVKSIwnSVB6bwOeHgeLDPs7P91F245TmFKbhXnvbo58hm8OXCvrHeHXP4X9PAa0SA7dtjX5zkA==
   dependencies:
     "@babel/core" "^7.27.4"
-    "@textlint/config-inliner" "0.18.5"
-    "@textlint/config-loader" "^15.0.1"
-    "@textlint/config-partial-parser" "0.18.5"
-    "@textlint/kernel" "^15.0.1"
-    "@textlint/module-interop" "^15.0.1"
-    "@textlint/runtime-helper" "0.18.5"
-    "@textlint/script-parser" "0.18.5"
-    "@textlint/textlint-plugin-markdown" "^15.0.1"
-    "@textlint/textlint-plugin-text" "^15.0.1"
-    "@textlint/types" "^15.0.1"
+    "@textlint/config-inliner" "0.19.0"
+    "@textlint/config-loader" "^16.2.6"
+    "@textlint/config-partial-parser" "0.19.0"
+    "@textlint/kernel" "^16.2.6"
+    "@textlint/module-interop" "^16.2.6"
+    "@textlint/script-parser" "0.19.0"
+    "@textlint/textlint-plugin-markdown" "^16.2.6"
+    "@textlint/textlint-plugin-text" "^16.2.6"
+    "@textlint/types" "^16.2.6"
     babel-loader "^8.2.2"
     babel-plugin-static-fs "^3.0.0"
     meow "^9.0.0"
     node-polyfill-webpack-plugin "^2.0.1"
     read-pkg "^5.2.0"
-    rimraf "^3.0.2"
     terser-webpack-plugin "^5.3.6"
     webpack "^5.91.0"
 
-"@textlint/script-parser@0.18.5":
-  version "0.18.5"
-  resolved "https://registry.yarnpkg.com/@textlint/script-parser/-/script-parser-0.18.5.tgz#ab0ba4ace68d3d9e83b6b3a7cac1f154ba522761"
-  integrity sha512-73Xl4DM1CrXvmJUf5TvheurR5XqHiu/wgRQizPAobD5z9J4N5Ron6BIQ5cQXB9M305nPOi5O5UaXyIKmkg9dfA==
-
-"@textlint/source-code-fixer@15.4.0", "@textlint/source-code-fixer@^15.0.1":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/source-code-fixer/-/source-code-fixer-15.4.0.tgz#9a3b71052cd9e1afa53c9342f621076e8a994b1f"
-  integrity sha512-Uwt+ev491nRFrJBM9A2cRDRUxy/HaIO5Gsgwzrbx6T2yp+owegZXN5hQn60Rm8s8tsKAFMkHm6zc0tovTfDobA==
-  dependencies:
-    "@textlint/types" "15.4.0"
-    debug "^4.4.3"
+"@textlint/script-parser@0.19.0":
+  version "0.19.0"
+  resolved "https://registry.yarnpkg.com/@textlint/script-parser/-/script-parser-0.19.0.tgz#b36b10e246d7fb2310734b67af7de93a4b99c6d7"
+  integrity sha512-m1TEV7I6zUiHPTsVt1ZVS0aFgbDenJ4HbsitUHxsnPh0UUu6NfJYtBBbzKUCsJ5t5JuhhZ8nBvTNt81i+bko8w==
 
 "@textlint/source-code-fixer@15.7.1":
   version "15.7.1"
@@ -834,6 +763,14 @@
   integrity sha512-Z8ZfQQbVH2GIUMzSGEQWKKnAFCH+mbQtw5ipigFHExUImx2RC2ppaR1m8ZAy7SYgbXGhvfkPKZ4ndEmVWTs5Mg==
   dependencies:
     "@textlint/types" "15.7.1"
+    debug "^4.4.3"
+
+"@textlint/source-code-fixer@16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/source-code-fixer/-/source-code-fixer-16.2.6.tgz#bae3ab15201733e7b9bb6ef7377a2f7c8c0bf998"
+  integrity sha512-NFx05kZKIPytQvgFKkywwCeKAcTiwu2+xO4zPF5BmCO/bLXf+uWl/ixw7MO0lBkY4nA3/t7ZByFK1u2QNBneZA==
+  dependencies:
+    "@textlint/types" "16.2.6"
     debug "^4.4.3"
 
 "@textlint/source-code-fixer@^12.6.1":
@@ -852,19 +789,19 @@
     "@textlint/types" "^13.4.1"
     debug "^4.3.4"
 
-"@textlint/text-to-ast@15.4.0":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/text-to-ast/-/text-to-ast-15.4.0.tgz#20b87ee24eb9cd3db309f26ed0bd984a59060b84"
-  integrity sha512-X80IrSTUuE0DTuQgeYd0PpiRyBN6L1AB4s71WDAFwqT/0anOxSEJznb0e2mAMu/H/01gZ7xyOfRcil0sZx/jhg==
-  dependencies:
-    "@textlint/ast-node-types" "15.4.0"
-
 "@textlint/text-to-ast@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/text-to-ast/-/text-to-ast-15.7.1.tgz#026035cadfb30be82264a90d29d29167dcf656bb"
   integrity sha512-W6AYCOcEAtw9hs0u69+Tte8hmWaLKYGdo3yBxgOpl20Q6AOkxxEaG305Nr5rgbO6caWJWkR/t2WxBkZzm3KG0A==
   dependencies:
     "@textlint/ast-node-types" "15.7.1"
+
+"@textlint/text-to-ast@16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/text-to-ast/-/text-to-ast-16.2.6.tgz#bab3ae1f0c4e010dadd9a36aaad0c0c5a569d331"
+  integrity sha512-9BKwPbWrBq/5SC9FyT4lrZACYHsbkceGzXpebJGtnYEknRHB5J6yXDNmahTds1wrhg6hrWQEpHq1i5F58gi2sw==
+  dependencies:
+    "@textlint/ast-node-types" "16.2.6"
 
 "@textlint/text-to-ast@^12.6.1":
   version "12.6.1"
@@ -902,13 +839,13 @@
   dependencies:
     "@textlint/markdown-to-ast" "^13.4.1"
 
-"@textlint/textlint-plugin-markdown@^15.0.1":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-markdown/-/textlint-plugin-markdown-15.4.0.tgz#d4c4a86976e4d24dd0db8faae13f1d7210842f8f"
-  integrity sha512-fI6lpnqknaVBYWF/mg0nvqcVu0OZ5qh8o8B/pkRYJx67Ku5GmIvHI+tZr907U9WjZH1DAtzvmATwXcQ73Wwilg==
+"@textlint/textlint-plugin-markdown@^16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-markdown/-/textlint-plugin-markdown-16.2.6.tgz#d952f0184b74d893bc682e1180dadd123e68c2db"
+  integrity sha512-Q7uhDc3CtqulBBOvlde1fbAU+oE6yssQ+rYtKBWCFFBg9jiWSrJemC6D3wjoQoz+MI2D/e1NoBYmUjNBhA8IfQ==
   dependencies:
-    "@textlint/markdown-to-ast" "15.4.0"
-    "@textlint/types" "15.4.0"
+    "@textlint/markdown-to-ast" "16.2.6"
+    "@textlint/types" "16.2.6"
 
 "@textlint/textlint-plugin-text@15.7.1":
   version "15.7.1"
@@ -932,20 +869,13 @@
   dependencies:
     "@textlint/text-to-ast" "^13.4.1"
 
-"@textlint/textlint-plugin-text@^15.0.1":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-text/-/textlint-plugin-text-15.4.0.tgz#e359860ba1d8e2d138cc77535d549dc9a93b7b74"
-  integrity sha512-Hm2+TI6mFSqfY7n0A11BNwiZj3nj2VWGQvs3kZG5ZuHltUr+ywZUZxD0lKUC4BWW/lqdnIWJSo31Y4fZIA3dGQ==
+"@textlint/textlint-plugin-text@^16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-text/-/textlint-plugin-text-16.2.6.tgz#f335800e9fe65dd2b8a73ea3aa0a394e7e020860"
+  integrity sha512-L/ROyHff4nDhEEGNEhOxHJlerZr8qy9kbMpoq3O9Z7EZXNYYFegkUFflx3h/I6OH0tfL2n0akFTY+BSnWIPlWQ==
   dependencies:
-    "@textlint/text-to-ast" "15.4.0"
-    "@textlint/types" "15.4.0"
-
-"@textlint/types@15.4.0", "@textlint/types@^15.0.1":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/types/-/types-15.4.0.tgz#1f6b778f162281282382687640ee7f1863a05ea0"
-  integrity sha512-ZMwJgw/xjxJufOD+IB7I2Enl9Si4Hxo04B76RwUZ5cKBKzOPcmd6WvGe2F7jqdgmTdGnfMU+Bo/joQrjPNIWqg==
-  dependencies:
-    "@textlint/ast-node-types" "15.4.0"
+    "@textlint/text-to-ast" "16.2.6"
+    "@textlint/types" "16.2.6"
 
 "@textlint/types@15.7.1":
   version "15.7.1"
@@ -953,6 +883,13 @@
   integrity sha512-Vye/GmFNBTgVzZFtIFJTmLB+s2A7oIADxNG6r9UhfPuY+Czv0z5G3xeyFZZudPlfxURsKUyPIU5XsjOFqVp33A==
   dependencies:
     "@textlint/ast-node-types" "15.7.1"
+
+"@textlint/types@16.2.6", "@textlint/types@^16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/types/-/types-16.2.6.tgz#0d70cee4932ffc4e262accb8d77a966da6e2996d"
+  integrity sha512-bxlR4r+r8ZVwXgk+f/0oMESw3EBQTvBelCS3EtWhxpD5QPI2PK5akcflVnRu5aMTZTJ14zcgwKZl5yD6BJZtvA==
+  dependencies:
+    "@textlint/ast-node-types" "16.2.6"
 
 "@textlint/types@^12.6.1":
   version "12.6.1"
@@ -968,15 +905,15 @@
   dependencies:
     "@textlint/ast-node-types" "^13.4.1"
 
-"@textlint/utils@15.4.0", "@textlint/utils@^15.0.1":
-  version "15.4.0"
-  resolved "https://registry.yarnpkg.com/@textlint/utils/-/utils-15.4.0.tgz#c246a2db77253ca7a71802894e7ce00d9b943336"
-  integrity sha512-vE3jYW10V4wwu0iBzyrozQKEXtThE4AU4fVLzBmo2NaN3old3/nua8/Drpmkeh49gO9+rXluqP76EpNrvXWm7w==
-
 "@textlint/utils@15.7.1":
   version "15.7.1"
   resolved "https://registry.yarnpkg.com/@textlint/utils/-/utils-15.7.1.tgz#01b597c216beda601a25d7e3191bbcc6178851cb"
   integrity sha512-+q5Z5fsNk/ixDY5D70ZCQungr7ppzBAAhmi207qDBzSBFeA5MM2ASGwMjPc5aMJ/3DvonI/01B3UIgbpVgIXVA==
+
+"@textlint/utils@16.2.6", "@textlint/utils@^16.2.6":
+  version "16.2.6"
+  resolved "https://registry.yarnpkg.com/@textlint/utils/-/utils-16.2.6.tgz#50d1ecf6403fb98cead7c331bf96ee3c7be43e50"
+  integrity sha512-UC12Wv8gv5X5vCepHJ7Qlbqr5Kr3Wg/UH6jwak3yE/i5jozSc4lh5w9Of0Rv8B9XwD8OV1o9PKssycS3CkccAg==
 
 "@textlint/utils@^12.6.1":
   version "12.6.1"
@@ -988,15 +925,14 @@
   resolved "https://registry.yarnpkg.com/@textlint/utils/-/utils-13.4.1.tgz#721b6c4c83a152f23a70ef0bbbdc7d1c635b5014"
   integrity sha512-wX8RT1ejHAPTDmqlzngf0zI5kYoe3QvGDcj+skoTxSv+m/wOs/NyEr92d+ahCP32YqFYzXlqU7aDx2FkULKT+g==
 
-"@textlint/website-generator@^0.18.0":
-  version "0.18.5"
-  resolved "https://registry.yarnpkg.com/@textlint/website-generator/-/website-generator-0.18.5.tgz#3230965381c3248763c450790350aab4bdc3bb34"
-  integrity sha512-IKIV6GeBSStkyeD8Gm6njMs1q5O3eYJvHG/nJs3w3OixwQ+hgAt9xxp2Hf3NvhYZ1qXHG06Iz40BhJUI5qhuQQ==
+"@textlint/website-generator@^0.19.0":
+  version "0.19.0"
+  resolved "https://registry.yarnpkg.com/@textlint/website-generator/-/website-generator-0.19.0.tgz#8f7c339b95ff4a582bc2aa01c38a519293130328"
+  integrity sha512-Ydt9hAMCzByU5UetwQWqZdRf9t9gCSTMsKxEtTv8CdpafBGPS5iPhqJG3jRx5mouBvy+AXa2EjHlyZMi0A9frw==
   dependencies:
-    "@textlint/script-compiler" "0.18.5"
+    "@textlint/script-compiler" "0.19.0"
     meow "^9.0.0"
     read-pkg "^5.2.0"
-    textchecker-element "0.18.5"
 
 "@types/eslint-scope@^3.7.3":
   version "3.7.7"
@@ -1272,11 +1208,6 @@ ansi-styles@^4.0.0, ansi-styles@^4.1.0:
   dependencies:
     color-convert "^2.0.1"
 
-app-root-path@^3.0.0:
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/app-root-path/-/app-root-path-3.1.0.tgz#5971a2fc12ba170369a7a1ef018c71e6e47c2e86"
-  integrity sha512-biN3PwB2gUtjaYy/isrU3aNWI5w+fAfvHkSvCKeQGxhmYpwKFUxudR3Yya+KqVRHBmEDYh+/lTozYCFbmzX4nA==
-
 argparse@^1.0.7:
   version "1.0.10"
   resolved "https://registry.yarnpkg.com/argparse/-/argparse-1.0.10.tgz#bcd6791ea5ae09725e17e5ad988134cd40b3d911"
@@ -1288,6 +1219,11 @@ argparse@^2.0.1:
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/argparse/-/argparse-2.0.1.tgz#246f50f3ca78a3240f6c997e8a9bd1eac49e4b38"
   integrity sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==
+
+argparse@^3.0.3:
+  version "3.0.5"
+  resolved "https://registry.yarnpkg.com/argparse/-/argparse-3.0.5.tgz#a83453fb311e239c987ba94e76574f760bd9e789"
+  integrity sha512-U1dXhyJkpza1NJXMyVfCTWtELao3TFxb8BW060AdsHFNCOtfRxPCCB9vQTthvAJJv7WdSX1wFBc6r4/y/zeiyw==
 
 array-buffer-byte-length@^1.0.1, array-buffer-byte-length@^1.0.2:
   version "1.0.2"
@@ -1396,11 +1332,6 @@ bail@^1.0.0:
   resolved "https://registry.yarnpkg.com/bail/-/bail-1.0.5.tgz#b6fa133404a392cbc1f8c4bf63f5953351e7a776"
   integrity sha512-xFbRxM1tahm08yHBP16MMjVUAvDaBMD38zsM9EMAUN61omwLmKlOpB/Zku5QkjZ8TZ4vn53pj+t518cH0S03RQ==
 
-balanced-match@^1.0.0:
-  version "1.0.2"
-  resolved "https://registry.yarnpkg.com/balanced-match/-/balanced-match-1.0.2.tgz#e83e3a7e3f300b34cb9d87f615fa0cbf357690ee"
-  integrity sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==
-
 balanced-match@^4.0.2:
   version "4.0.4"
   resolved "https://registry.yarnpkg.com/balanced-match/-/balanced-match-4.0.4.tgz#bfb10662feed8196a2c62e7c68e17720c274179a"
@@ -1455,14 +1386,6 @@ boundary@^2.0.0:
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/boundary/-/boundary-2.0.0.tgz#169c8b1f0d44cf2c25938967a328f37e0a4e5efc"
   integrity sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA==
-
-brace-expansion@^1.1.7:
-  version "1.1.11"
-  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-1.1.11.tgz#3c7fcbf529d87226f3d2f52b966ff5271eb441dd"
-  integrity sha512-iCuPHDFgrHX7H2vEI/5xpz07zSHB00TpugqhmYtVmMO6518mCuRMoOYFldEBl0g187ufozdaHgWKcYFb61qGiA==
-  dependencies:
-    balanced-match "^1.0.0"
-    concat-map "0.0.1"
 
 brace-expansion@^5.0.5:
   version "5.0.7"
@@ -1782,11 +1705,6 @@ commondir@^1.0.1:
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/commondir/-/commondir-1.0.1.tgz#ddd800da0c66127393cca5950ea968a3aaf1253b"
   integrity sha512-W9pAhw0ja1Edb5GVdIF1mjZw/ASI0AlShXM83UUGe2DVr5TdAPEA1OA8m/g8zWp9x6On7gqufY+FatDbC3MDQg==
-
-concat-map@0.0.1:
-  version "0.0.1"
-  resolved "https://registry.yarnpkg.com/concat-map/-/concat-map-0.0.1.tgz#d8a96bd77fd68df7793a73036a3ba0d5405d477b"
-  integrity sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==
 
 console-browserify@^1.2.0:
   version "1.2.0"
@@ -2285,11 +2203,6 @@ event-target-shim@^5.0.0:
   resolved "https://registry.yarnpkg.com/event-target-shim/-/event-target-shim-5.0.1.tgz#5d4d3ebdf9583d63a5333ce2deb7480ab2b05789"
   integrity sha512-i/2XbnSz/uxRCU6+NdVJgKWDTM427+MqYbkQzD321DuCQJUqOuJKIA0IM2+W2xtYHdKOmZ4dR6fExsd4SXL+WQ==
 
-eventmit@^1.1.0:
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/eventmit/-/eventmit-1.1.0.tgz#dbfc4b7efa1acd0347ca87a51c3bb666e89957f4"
-  integrity sha512-H8+aEVjVGAvvlpEmNm4NnQu9yNEeV0RJfNoeTQizfj6LS+6wAvESFzHzubDkjw5I2HU+LA4eFe+jg2jEtbj1zw==
-
 events@^1.1.0:
   version "1.1.1"
   resolved "https://registry.yarnpkg.com/events/-/events-1.1.1.tgz#9ebdb7635ad099c70dcc4c2a1f5004288e8bd924"
@@ -2495,11 +2408,6 @@ fresh@^2.0.0:
   resolved "https://registry.yarnpkg.com/fresh/-/fresh-2.0.0.tgz#8dd7df6a1b3a1b3a5cf186c05a5dd267622635a4"
   integrity sha512-Rx/WycZ60HOaqLKAi6cHRKKI7zxWbJ31MhntmtwMoaTeF7XFH9hhBp8vITaMidfljRQ6eYWCKkaTK+ykVJHP2A==
 
-fs.realpath@^1.0.0:
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/fs.realpath/-/fs.realpath-1.0.0.tgz#1504ad2523158caa40db4a2787cb01411994ea4f"
-  integrity sha512-OO0pH2lK6a0hZnAdau5ItzHPI6pUlvI7jMVnxUQRtw4owF2wk8lOSabtGDCTP4Ggrg2MbGnWO9X8K1t4+fGMDw==
-
 function-bind@^1.1.2:
   version "1.1.2"
   resolved "https://registry.yarnpkg.com/function-bind/-/function-bind-1.1.2.tgz#2c02d864d97f3ea6c8830c464cbd11ab6eab7a1c"
@@ -2600,18 +2508,6 @@ glob@^13.0.6:
     minipass "^7.1.3"
     path-scurry "^2.0.2"
 
-glob@^7.1.3:
-  version "7.2.3"
-  resolved "https://registry.yarnpkg.com/glob/-/glob-7.2.3.tgz#b8df0fb802bbfa8e89bd1d938b4e16578ed44f2b"
-  integrity sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==
-  dependencies:
-    fs.realpath "^1.0.0"
-    inflight "^1.0.4"
-    inherits "2"
-    minimatch "^3.1.1"
-    once "^1.3.0"
-    path-is-absolute "^1.0.0"
-
 globalthis@^1.0.4:
   version "1.0.4"
   resolved "https://registry.yarnpkg.com/globalthis/-/globalthis-1.0.4.tgz#7430ed3a975d97bfb59bcce41f5cabbafa651236"
@@ -2625,7 +2521,7 @@ gopd@^1.0.1, gopd@^1.2.0:
   resolved "https://registry.yarnpkg.com/gopd/-/gopd-1.2.0.tgz#89f56b8217bdbc8802bd299df6d7f1081d7e51a1"
   integrity sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==
 
-graceful-fs@^4.1.11, graceful-fs@^4.1.2, graceful-fs@^4.2.11, graceful-fs@^4.2.4:
+graceful-fs@^4.1.2, graceful-fs@^4.2.11, graceful-fs@^4.2.4:
   version "4.2.11"
   resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.11.tgz#4183e4e8bf08bb6e05bbb2f7d2e0c8f712ca40e3"
   integrity sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==
@@ -2811,11 +2707,6 @@ ieee754@^1.2.1:
   resolved "https://registry.yarnpkg.com/ieee754/-/ieee754-1.2.1.tgz#8eb7a10a63fff25d15a57b001586d177d1b0d352"
   integrity sha512-dcyqhDvX1C46lXZcVqCpK+FtMRQVdIMN6/Df5js2zouUsqG7I6sFxitIC+7KYK29KdXOLHdu9zL4sFnoVQnqaA==
 
-imurmurhash@^0.1.4:
-  version "0.1.4"
-  resolved "https://registry.yarnpkg.com/imurmurhash/-/imurmurhash-0.1.4.tgz#9218b9b2b928a238b13dc4fb6b6d576f231453ea"
-  integrity sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==
-
 indent-string@^4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/indent-string/-/indent-string-4.0.0.tgz#624f8f4497d619b2d9768531d58f4122854d7251"
@@ -2826,15 +2717,7 @@ index-to-position@^1.1.0:
   resolved "https://registry.yarnpkg.com/index-to-position/-/index-to-position-1.2.0.tgz#c800eb34dacf4dbf96b9b06c7eb78d5f704138b4"
   integrity sha512-Yg7+ztRkqslMAS2iFaU+Oa4KTSidr63OsFGlOrJoW981kIYO3CGCS3wA95P1mUi/IVSJkn0D479KTJpVpvFNuw==
 
-inflight@^1.0.4:
-  version "1.0.6"
-  resolved "https://registry.yarnpkg.com/inflight/-/inflight-1.0.6.tgz#49bd6331d7d02d0c09bc910a1075ba8165b56df9"
-  integrity sha512-k92I/b08q4wvFscXCLvqfsHCrjrF7yiXsQuIVvVE7N82W3+aqpzuUdBbfhWcy/FZR3/4IgflMgKLOsvPDrGCJA==
-  dependencies:
-    once "^1.3.0"
-    wrappy "1"
-
-inherits@2, inherits@^2.0.1, inherits@^2.0.3, inherits@^2.0.4, inherits@~2.0.4:
+inherits@^2.0.1, inherits@^2.0.3, inherits@^2.0.4, inherits@~2.0.4:
   version "2.0.4"
   resolved "https://registry.yarnpkg.com/inherits/-/inherits-2.0.4.tgz#0fa2c64f932917c3433a0ded55363aae37416b7c"
   integrity sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==
@@ -3221,6 +3104,13 @@ js-yaml@^4.1.1:
   dependencies:
     argparse "^2.0.1"
 
+js-yaml@^5.5.0:
+  version "5.6.2"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.2.tgz#eb10649a999799cf8564de745dbf0e15165c8bda"
+  integrity sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==
+  dependencies:
+    argparse "^3.0.3"
+
 jsesc@^3.0.2:
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/jsesc/-/jsesc-3.1.0.tgz#74d335a234f67ed19907fdadfac7ccf9d409825d"
@@ -3246,7 +3136,7 @@ json-schema-typed@^8.0.2:
   resolved "https://registry.yarnpkg.com/json-schema-typed/-/json-schema-typed-8.0.2.tgz#e98ee7b1899ff4a184534d1f167c288c66bbeff4"
   integrity sha512-fQhoXdcvc3V28x7C7BMs4P5+kNlgUURe2jmUT1T//oBRMDrqy1QPelJimwZGo7Hg9VPV3EQV5Bnq4hbFy2vetA==
 
-json5@^2.1.2, json5@^2.2.2, json5@^2.2.3:
+json5@^2.1.2, json5@^2.2.3:
   version "2.2.3"
   resolved "https://registry.yarnpkg.com/json5/-/json5-2.2.3.tgz#78cd6f1a19bdc12b73db5ad0c61efd66c1e29283"
   integrity sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==
@@ -3292,11 +3182,6 @@ lines-and-columns@^1.1.6:
   version "1.2.4"
   resolved "https://registry.yarnpkg.com/lines-and-columns/-/lines-and-columns-1.2.4.tgz#eca284f75d2965079309dc0ad9255abb2ebc1632"
   integrity sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==
-
-lit-html@^1.3.0:
-  version "1.4.1"
-  resolved "https://registry.yarnpkg.com/lit-html/-/lit-html-1.4.1.tgz#0c6f3ee4ad4eb610a49831787f0478ad8e9ae5e0"
-  integrity sha512-B9btcSgPYb1q4oSOb/PrOT6Z/H+r6xuNzfH4lFli/AWhYwdtrgQkQWBbIc6mdnf6E2IL3gDXdkkqNktpU0OZQA==
 
 loader-runner@^4.2.0:
   version "4.3.0"
@@ -3685,13 +3570,6 @@ minimatch@^10.2.2:
   dependencies:
     brace-expansion "^5.0.5"
 
-minimatch@^3.1.1:
-  version "3.1.2"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-3.1.2.tgz#19cd194bfd3e428f049a70817c038d89ab4be35b"
-  integrity sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==
-  dependencies:
-    brace-expansion "^1.1.7"
-
 minimist-options@4.1.0:
   version "4.1.0"
   resolved "https://registry.yarnpkg.com/minimist-options/-/minimist-options-4.1.0.tgz#c0655713c53a8a2ebd77ffa247d342c40f010619"
@@ -3705,11 +3583,6 @@ minipass@^7.1.2, minipass@^7.1.3:
   version "7.1.3"
   resolved "https://registry.yarnpkg.com/minipass/-/minipass-7.1.3.tgz#79389b4eb1bb2d003a9bba87d492f2bd37bdc65b"
   integrity sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==
-
-mkdirp@^1.0.4:
-  version "1.0.4"
-  resolved "https://registry.yarnpkg.com/mkdirp/-/mkdirp-1.0.4.tgz#3eb5ed62622756d79a5f0e2a221dfebad75c2f7e"
-  integrity sha512-vVqVZQyf3WLx2Shd0qJ9xuvqgAyKPLAiqITEtqW0oIUjzo3PePDd6fW9iFz30ef7Ysp/oiWqbhszeGWW2T6Gzw==
 
 moji@^0.5.1:
   version "0.5.1"
@@ -3767,13 +3640,6 @@ neotraverse@^0.6.18:
   version "0.6.18"
   resolved "https://registry.yarnpkg.com/neotraverse/-/neotraverse-0.6.18.tgz#abcb33dda2e8e713cf6321b29405e822230cdb30"
   integrity sha512-Z4SmBUweYa09+o6pG+eASabEpP6QkQ70yHj351pQoEXIs8uHbaU2DWVmzBANKgflPa47A50PtB2+NgRpQvr7vA==
-
-node-localstorage@^2.1.6:
-  version "2.2.1"
-  resolved "https://registry.yarnpkg.com/node-localstorage/-/node-localstorage-2.2.1.tgz#869723550a4883e426cb391d2df0b563a51c7c1c"
-  integrity sha512-vv8fJuOUCCvSPjDjBLlMqYMHob4aGjkmrkaE42/mZr0VT+ZAU10jRF8oTnX9+pgU9/vYJ8P7YT3Vd6ajkmzSCw==
-  dependencies:
-    write-file-atomic "^1.1.4"
 
 node-polyfill-webpack-plugin@^2.0.1:
   version "2.0.1"
@@ -3907,7 +3773,7 @@ on-finished@^2.4.1:
   dependencies:
     ee-first "1.1.1"
 
-once@^1.3.0, once@^1.4.0:
+once@^1.4.0:
   version "1.4.0"
   resolved "https://registry.yarnpkg.com/once/-/once-1.4.0.tgz#583b1aa775961d4b113ac17d9c50baef9dd76bd1"
   integrity sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==
@@ -3939,11 +3805,6 @@ own-keys@^1.0.1:
     get-intrinsic "^1.2.6"
     object-keys "^1.1.1"
     safe-push-apply "^1.0.0"
-
-p-debounce@^2.1.0:
-  version "2.1.0"
-  resolved "https://registry.yarnpkg.com/p-debounce/-/p-debounce-2.1.0.tgz#e79f70c6e325cbb9bddbcbec0b81025084671ad3"
-  integrity sha512-M9bMt62TTnozdZhqFgs+V7XD2MnuKCaz+7fZdlu2/T7xruI3uIE5CicQ0vx1hV7HIUYF0jF+4/R1AgfOkl74Qw==
 
 p-limit@^2.2.0:
   version "2.3.0"
@@ -4011,11 +3872,6 @@ parse-json@^8.0.0:
     index-to-position "^1.1.0"
     type-fest "^4.39.1"
 
-parse-unit@^1.0.1:
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/parse-unit/-/parse-unit-1.0.1.tgz#7e1bb6d5bef3874c28e392526a2541170291eecf"
-  integrity sha512-hrqldJHokR3Qj88EIlV/kAyAi/G5R2+R56TBANxNMy0uPlYcttx0jnMW6Yx5KsKPSbC3KddM/7qQm3+0wEXKxg==
-
 parse5@^5.0.0:
   version "5.1.1"
   resolved "https://registry.yarnpkg.com/parse5/-/parse5-5.1.1.tgz#f68e4e5ba1852ac2cadc00f4555fff6c2abb6178"
@@ -4035,11 +3891,6 @@ path-exists@^4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/path-exists/-/path-exists-4.0.0.tgz#513bdbe2d3b95d7762e8c1137efa195c6c61b5b3"
   integrity sha512-ak9Qy5Q7jYb2Wwcey5Fpvg2KoAc/ZIhLSLOSBmRmygPsGwkVVt0fZa0qrtMz+m6tJTAHfZQ8FnmB4MG4LWy7/w==
-
-path-is-absolute@^1.0.0:
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/path-is-absolute/-/path-is-absolute-1.0.1.tgz#174b9268735534ffbc7ace6bf53a5a9e1b5c5f5f"
-  integrity sha512-AVbw3UJ2e9bq64vSaS9Am0fje1Pa8pbGqTTsmXfaIiMpnr5DlDhfJOuLj9Sf95ZPVDAUerDfEk88MPmPe7UCQg==
 
 path-key@^3.1.0:
   version "3.1.1"
@@ -4230,16 +4081,6 @@ raw-body@^3.0.0, raw-body@^3.0.2:
     iconv-lite "~0.7.0"
     unpipe "~1.0.0"
 
-rc-config-loader@^4.1.3:
-  version "4.1.3"
-  resolved "https://registry.yarnpkg.com/rc-config-loader/-/rc-config-loader-4.1.3.tgz#1352986b8a2d8d96d6fd054a5bb19a60c576876a"
-  integrity sha512-kD7FqML7l800i6pS6pvLyIE2ncbk9Du8Q0gp/4hMPhJU6ZxApkoLcGD8ZeqgiAlfwZ6BlETq6qqe+12DUL207w==
-  dependencies:
-    debug "^4.3.4"
-    js-yaml "^4.1.0"
-    json5 "^2.2.2"
-    require-from-string "^2.0.2"
-
 rc-config-loader@^4.1.4:
   version "4.1.4"
   resolved "https://registry.yarnpkg.com/rc-config-loader/-/rc-config-loader-4.1.4.tgz#6cc79042ac193ebed9f082fcba7b823d9dc143cc"
@@ -4247,6 +4088,16 @@ rc-config-loader@^4.1.4:
   dependencies:
     debug "^4.4.3"
     js-yaml "^4.1.1"
+    json5 "^2.2.3"
+    require-from-string "^2.0.2"
+
+rc-config-loader@^4.2.0:
+  version "4.2.0"
+  resolved "https://registry.yarnpkg.com/rc-config-loader/-/rc-config-loader-4.2.0.tgz#120a69092114b9f59a73a8bc4443874fc725c45f"
+  integrity sha512-PoQabZw5RBxSW9jJhI1WJ8hpLYCjF4PrkhqkkjXYKRpWTo1cn3ovdXku2spdS79dnD3pT/axXeEUnwbG8qxz9A==
+  dependencies:
+    debug "^4.4.3"
+    js-yaml "^5.5.0"
     json5 "^2.2.3"
     require-from-string "^2.0.2"
 
@@ -4433,13 +4284,6 @@ ret@~0.1.10:
   version "0.1.15"
   resolved "https://registry.yarnpkg.com/ret/-/ret-0.1.15.tgz#b8a4825d5bdb1fc3f6f53c2bc33f81388681c7bc"
   integrity sha512-TTlYpa+OL+vMMNG24xSlQGEJ3B/RzEfUlLct7b5G/ytav+wPrplCpVMFuwzXbkecJrb6IYo1iFb0S9v37754mg==
-
-rimraf@^3.0.2:
-  version "3.0.2"
-  resolved "https://registry.yarnpkg.com/rimraf/-/rimraf-3.0.2.tgz#f1a5402ba6220ad52cc1282bac1ae3aa49fd061a"
-  integrity sha512-JZkJMZkAGFFPP2YqXZXPbMlMBgsxzE8ILs4lMIX/2o0L9UBw9O/Y3o6wFw/i9YLapcUJWwqbi3kdxIPdC62TIA==
-  dependencies:
-    glob "^7.1.3"
 
 ripemd160@^2.0.0, ripemd160@^2.0.1:
   version "2.0.2"
@@ -4706,11 +4550,6 @@ slice-ansi@^4.0.0:
     astral-regex "^2.0.0"
     is-fullwidth-code-point "^3.0.0"
 
-slide@^1.1.5:
-  version "1.1.6"
-  resolved "https://registry.yarnpkg.com/slide/-/slide-1.1.6.tgz#56eb027d65b4d2dce6cb2e2d32c4d4afc9e1d707"
-  integrity sha512-NwrtjCg+lZoqhFU8fOwl4ay2ei8PaqCBOUV3/ektPY9trO1yQ1oXEfmHAhKArUVUr/hOHvy5f6AdP17dCM0zMw==
-
 source-map-support@~0.5.20:
   version "0.5.21"
   resolved "https://registry.yarnpkg.com/source-map-support/-/source-map-support-0.5.21.tgz#04fe7c7f9e1ed2d662233c28cb2b35b9f63f6e4f"
@@ -4943,28 +4782,10 @@ terser@^5.26.0:
     commander "^2.20.0"
     source-map-support "~0.5.20"
 
-text-caret-pos@^1.0.1:
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/text-caret-pos/-/text-caret-pos-1.0.1.tgz#066d525d7644c1ca070ffd2763e2e426907b9bce"
-  integrity sha512-Jx3s/RrfyCIbPlxXYvb7gwxQNtNLd2hn0nvDbpw2qBie8JQuZsNKDOo4ACjoIDdR26UsIeFquS6luJIjxVhP8w==
-
 text-table@^0.2.0:
   version "0.2.0"
   resolved "https://registry.yarnpkg.com/text-table/-/text-table-0.2.0.tgz#7f5ee823ae805207c00af2df4a84ec3fcfa570b4"
   integrity sha512-N+8UisAXDGk8PFXP4HAzVR9nbfmVJ3zYLAWiTIoqC5v5isinhr+r5uaO8+7r3BMfuNIufIsA7RdpVgacC2cSpw==
-
-textchecker-element@0.18.5:
-  version "0.18.5"
-  resolved "https://registry.yarnpkg.com/textchecker-element/-/textchecker-element-0.18.5.tgz#5be7c2aa2252bc70a1941f9ce383a77959f7ed60"
-  integrity sha512-rXDB3AAn0VByUNIS+BdobCJ+JcWCGpUMrh8gKgXK+am+41qlpqWrteEcDUxUnbELh/nSxfeLL05JqU/qEL+8Fg==
-  dependencies:
-    "@textlint/source-code-fixer" "^15.0.1"
-    "@textlint/types" "^15.0.1"
-    eventmit "^1.1.0"
-    lit-html "^1.3.0"
-    p-debounce "^2.1.0"
-    text-caret-pos "^1.0.1"
-    to-px "^1.1.0"
 
 textlint-filter-rule-allowlist@^4.0.0:
   version "4.0.0"
@@ -5425,13 +5246,6 @@ to-fast-properties@^2.0.0:
   resolved "https://registry.yarnpkg.com/to-fast-properties/-/to-fast-properties-2.0.0.tgz#dc5e698cbd079265bc73e0377681a4e4e83f616e"
   integrity sha512-/OaKK0xYrs3DmxRYqL/yDc+FxFUVYhDlXMhRmv3z915w2HF1tnN1omB354j8VUGO/hbRzyD6Y3sA7v7GS/ceog==
 
-to-px@^1.1.0:
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/to-px/-/to-px-1.1.0.tgz#b6b269ed5db0cc9aefc15272a4c8bcb2ca1e99ca"
-  integrity sha512-bfg3GLYrGoEzrGoE05TAL/Uw+H/qrf2ptr9V3W7U0lkjjyYnIfgxmVLUfhQ1hZpIQwin81uxhDjvUkDYsC0xWw==
-  dependencies:
-    parse-unit "^1.0.1"
-
 to-regex@^3.0.2:
   version "3.0.2"
   resolved "https://registry.yarnpkg.com/to-regex/-/to-regex-3.0.2.tgz#13cfdd9b336552f30b51f33a8ae1b42a7a7599ce"
@@ -5888,15 +5702,6 @@ wrappy@1:
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/wrappy/-/wrappy-1.0.2.tgz#b5243d8f3ec1aa35f1364605bc0d1036e30ab69f"
   integrity sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==
-
-write-file-atomic@^1.1.4:
-  version "1.3.4"
-  resolved "https://registry.yarnpkg.com/write-file-atomic/-/write-file-atomic-1.3.4.tgz#f807a4f0b1d9e913ae7a48112e6cc3af1991b45f"
-  integrity sha512-SdrHoC/yVBPpV0Xq/mUZQIpW2sWXAShb/V4pomcJXh92RuaO+f3UTWItiR3Px+pLnV2PvC2/bfn5cwr5X6Vfxw==
-  dependencies:
-    graceful-fs "^4.1.11"
-    imurmurhash "^0.1.4"
-    slide "^1.1.5"
 
 xtend@^4.0.0, xtend@^4.0.1, xtend@^4.0.2:
   version "4.0.2"
